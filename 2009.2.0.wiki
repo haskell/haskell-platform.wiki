@@ -1,0 +1,62 @@
+'''Haskell Platform 2009.2.0'''
+
+The following compilers, libraries and tools were specified as the 2009.2.0 Haskell Platform.
+
+== Compilers ==
+
+|| Name                      || Maintainer || Version ||
+|| [wiki:Compiler/GHC GHC]   || GHC Team   || 6.10.2  || 
+
+== Libraries ==
+
+|| Name                                 || Maintainer   ||
+|| [wiki:Library/array array]           || libraries@   || 
+|| [wiki:Library/cgi cgi]               || libraries@   ||
+|| [wiki:Library/base base]             || libraries@   ||
+|| [wiki:Library/fgl fgl]               || erwig ||
+|| [wiki:Library/bytestring bytestring] || dons ||
+|| [wiki:Library/GLUT GLUT]             || panne ||
+|| [wiki:Library/Cabal Cabal]           || dcoutts ||
+|| [wiki:Library/haskell-src haskell-src]  || libraries@ ||
+|| [wiki:Library/containers containers] || libraries@ ||
+|| [wiki:Library/html html]             || libraries@ ||
+|| [wiki:Library/directory directory]   || libraries@ ||
+|| [wiki:Library/HTTP HTTP]             || libraries@ ||
+|| [wiki:Library/editline editline]     || libraries@ ||
+|| [wiki:Library/HUnit HUnit]           || libraries@ ||
+|| [wiki:Library/filepath filepath]     || ndm ||
+|| [wiki:Library/mtl mtl] ||                 libraries@ ||
+||  [wiki:Library/network network] ||  tibbe ||
+|| [wiki:Library/haskell98 haskell98] || libraries@ ||
+|| [wiki:Library/hpc hpc] || andygill ||
+||  [wiki:Library/OpenGL OpenGL] || panne ||
+|| [wiki:Library/integer integer] || GHC Team ||
+|| [wiki:Library/parallel parallel] || libraries@ ||
+|| [wiki:Library/old-locale old-locale] || libraries@ ||
+|| [wiki:Library/parsec parsec] || derek elkins ||
+|| [wiki:Library/old-time old-time]  || libraries@ ||
+||  [wiki:Library/QuickCheck QuickCheck] || Koen Claessen ||
+|| [wiki:Library/packedstring packedstring] || libraries@ ||
+
+|| [wiki:Library/regex-base regex-base] || chrisk ||
+|| [wiki:Library/pretty pretty] || libraries@ ||
+|| [wiki:Library/regex-compat regex-compat] || chrisk ||
+|| [wiki:Library/process process] || simonmar ||
+|| [wiki:Library/regex-posix regex-posix] || chrisk ||
+|| [wiki:Library/random random] || libraries@ ||
+||  [wiki:Library/stm stm] || GHC Team ||
+|| [wiki:Library/syb syb] || libraries@ ||
+|| [wiki:Library/time time] || Ashley Yakeley ||
+|| [wiki:Library/template-haskell template-haskell] || libraries@ ||
+|| [wiki:Library/xhtml xhtml] || libraries@ ||
+|| [wiki:Library/unix unix] or [wiki:Library/Win32  Win32] || libraries@ ||
+||  [wiki:Library/zlib zlib] || dcoutts || 
+
+
+== Applications ==
+
+|| Tool                                       || Maintainer ||
+|| [wiki:Library/haddock haddock]             || waern    ||
+|| [wiki:Library/happy happy]                 || simonmar ||
+|| [wiki:Library/alex alex]                   || simonmar ||
+|| [wiki:Library/cabal-install cabal-install] || dcoutts  ||

@@ -1,0 +1,23 @@
+== Description ==
+
+A package for sending and receiving HTTP requests and responses, all implemented in Haskell.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/HTTP
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  HTTP 4000.0.6 || 
+|| 2009.2.0.1 ||  HTTP 4000.0.6 ||
+
+== Latest version ==
+
+4000.0.7
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==

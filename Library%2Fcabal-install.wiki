@@ -1,0 +1,23 @@
+== Description ==
+
+The 'cabal' command-line program simplifies the process of managing Haskell software by automating the fetching, configuration, compilation and installation of Haskell libraries and programs. 
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/cabal-install
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  cabal-install 0.6.2 || 
+|| 2009.2.0.1 ||  cabal-install 0.6.2 ||
+
+== Latest version ==
+
+0.6.2
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==

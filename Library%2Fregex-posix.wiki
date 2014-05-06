@@ -1,0 +1,17 @@
+== Description ==
+
+The posix regex backend for regex-base.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/regex-posix
+
+== Latest version ==
+
+0.94.1
+
+== Version shipped with GHC 6.10.2 ==
+
+0.72.0.3
+
+== Discussion ==

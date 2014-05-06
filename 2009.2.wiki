@@ -1,0 +1,65 @@
+= 2009.2.x major release series =
+
+This page is for the release team to coordinate all info for the 2009.2.x major release series.
+
+== Existing releases in this major release series ==
+
+    * [wiki:2009.2.0], Monday 4th May (actual release slipped by one day)
+
+== Sign on for 2009.2.0.1 ==
+
+ || Platform || Works? ||
+ || [http://haskell.org/~duncan/haskell-platform-2009.2.0.1.tar.gz Unix    RC] || Martijn, Don, Trevor, Duncan ||
+ || [http://projects.haskell.org/pipermail/haskell-platform/2009-June/000407.html Windows RC] ||  Paulo, Don   || 
+ || Mac     RC (?) ||    ||
+
+ || Distros || Provided?   ||
+ || Arch    || || 
+ || Gentoo  || ||
+ || Nix     || ||
+
+== Schedule for minor releases ==
+
+    * 2009.2.0, Monday 4th May
+    * Freeze for package changes for 2009.2.0.1: Monday 18th May
+    * 2009.2.0.1, Monday 1st June (4 weeks after .0)
+    * ~~2009.2.0.2, Monday 13th July (6 weeks after .1)~~
+
+The 2009.2.0.2 release has been delayed by two weeks so that it can include ghc-6.10.4.
+
+    * 2009.2.0.2, Monday 27th July
+
+== Tickets ==
+
+ * [http://trac.haskell.org/haskell-platform/query?status=new&status=assigned&status=reopened&milestone=2009.2.0.1&order=priority Tasks for the next minor release 2009.2.0.1]
+ * All [report:1 open tickets] relating to the platform
+
+== Candidates for Upgrade in 2009.2.0.1 ==
+
+These packages have version-compliant (?) newer versions than provided in 2009.2.0:
+
+|| Package                                 || Ticket || Result ||
+|| [wiki:Library/GLUT GLUT 2.1.2.1]        || #38    || NO     ||
+|| [wiki:Library/network network 2.2.1.1]  || #39    || YES    ||
+|| [wiki:Library/OpenGL OpenGL 2.2.1.1 ]   || #40    || NO     ||
+|| [wiki:Library/happy happy 1.18.4]       || #41    || YES    ||
+|| [wiki:Compiler/GHC GHC 6.10.3]          || #42    || YES    ||
+|| [wiki:Library/HTTP 4000.0.7]            || #52       ||  NO      ||
+
+== Candidates for explicit inclusion in 2009.2.0.1 ==
+
+|| Package || Ticket || Result ||
+|| [wiki:Library/editline] || #44 || YES ||
+
+Note: we would not normally add packages in a minor release. editline is an exception because it was a core library with GHC-6.10.1 and 6.10.2 but was removed with 6.10.3 and we have decided to include GHC-6.10.3.
+
+== Candidates for Upgrade in 2009.2.0.2 ==
+
+|| Package                                 || Result || Notes             ||
+|| [wiki:Compiler/GHC GHC 6.10.4]          || YES    ||                   ||
+|| [wiki:Library/network network 2.2.1.3]  || YES    || bug-fix only      ||
+|| [wiki:Library/zlib zlib 0.5.2.0]        || NO     || contains new APIs ||
+|| [wiki:Library/time time 1.1.3]          || NO     || contains new APIs ||
+|| [wiki:Library/HTTP HTTP 4000.0.7]       || NO     || contains new APIs ||
+
+[http://projects.haskell.org/pipermail/haskell-platform/2009-July/000564.html Mailing list discussion]

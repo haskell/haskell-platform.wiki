@@ -1,0 +1,23 @@
+== Description ==
+
+This is a Haskell library for writing CGI programs.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/cgi
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  cgi 3001.1.7.1 || 
+|| 2009.2.0.1 ||  cgi 3001.1.7.1 ||
+
+== Latest version ==
+
+3001.1.7.1
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==

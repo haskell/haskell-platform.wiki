@@ -1,0 +1,25 @@
+== Description ==
+
+Haddock is a documentation-generation tool for Haskell libraries.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/haddock
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  haddock 2.4.2 || 
+|| 2009.2.0.1 ||  haddock 2.4.2 ||
+|| 2009.2.0.2 ||  haddock 2.4.2 ||
+|| 2010.1.0.0 ||  haddock 2.7.2 ||
+
+== Latest version ==
+
+2.7.2
+
+== Version shipped with GHC 6.10.2 ==
+
+2.4.2
+
+== Discussion ==

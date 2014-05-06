@@ -1,0 +1,25 @@
+== Description ==
+
+This package provides a pure interface for compressing and decompressing streams of data represented as lazy ByteStrings.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/zlib
+
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  time 0.5.0.0 || 
+|| 2009.2.0.1 ||  time 0.5.0.0 ||
+
+
+== Latest version ==
+
+0.5.0.0
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==

@@ -1,0 +1,24 @@
+== Description ==
+
+Networking-related facilities.
+
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/network
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  network 2.2.1 || 
+|| 2009.2.0.1 ||  network 2.2.1.1 ||
+
+== Latest version ==
+
+2.2.1.2
+
+This version was not included in the 2009.2.0.1 release due to a regression.
+
+== Tickets ==
+
+#39

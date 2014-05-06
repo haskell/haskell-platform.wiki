@@ -1,0 +1,23 @@
+== Description ==
+
+Martin Erwig's Functional Graph Library.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/fgl
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  fgl 5.4.2.2 || 
+|| 2009.2.0.1 ||  fgl 5.4.2.2 ||
+
+== Latest version ==
+
+5.4.2.2
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==

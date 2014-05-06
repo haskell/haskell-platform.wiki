@@ -1,0 +1,23 @@
+== Description ==
+
+This package contains a combinator library for constructing HTML documents.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/html
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  html 1.0.1.2 || 
+|| 2009.2.0.1 ||  html 1.0.1.2 ||
+
+== Latest version ==
+
+1.0.1.2
+
+== Version shipped with GHC 6.10.2 ==
+
+1.0.1.2
+
+== Discussion ==

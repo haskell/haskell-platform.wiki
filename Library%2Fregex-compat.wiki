@@ -1,0 +1,17 @@
+== Description ==
+
+One module layer over regex-posix to replace Text.Regex.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/regex-compat
+
+== Latest version ==
+
+0.92
+
+== Version shipped with GHC 6.10.2 ==
+
+0.71.0.1
+
+== Discussion ==

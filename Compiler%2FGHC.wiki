@@ -1,0 +1,23 @@
+== Description ==
+
+The Glasgow Haskell Compiler
+
+== Hackage URL ==
+
+http://haskell.org/ghc
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  ghc 6.10.2 || 
+|| 2009.2.0.1 ||  ghc 6.10.3 ||
+
+== Latest version ==
+
+ghc 6.10.3
+
+ghc 6.10.4 is expected soon.
+
+== Discussion ==
+
+#42

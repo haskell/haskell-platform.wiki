@@ -1,0 +1,23 @@
+== Description ==
+
+This package provides combinators for producing XHTML 1.0, including the Strict, Transitional and Frameset variants.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/xhtml
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  xhtml 3000.2.0.1 || 
+|| 2009.2.0.1 ||  xhtml 3000.2.0.1 ||
+
+== Latest version ==
+
+3000.2.0.1
+
+== Version shipped with GHC 6.10.2 ==
+
+3000.2.0.1
+
+== Discussion ==

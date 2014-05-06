@@ -1,0 +1,20 @@
+== Description ==
+
+This package contains the Prelude and its support libraries,
+and a large collection of useful libraries ranging from data
+structures to parsing combinators and debugging utilities.
+
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/base
+
+== Latest version ==
+
+4.1.0.0
+
+== Version shipped with GHC 6.10.2 ==
+
+4.1.0.0
+
+== Discussion ==

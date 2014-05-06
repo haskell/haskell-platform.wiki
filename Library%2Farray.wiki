@@ -1,0 +1,18 @@
+== Description ==
+
+This package defines the classes IArray of immutable arrays and MArray of arrays mutable within
+appropriate monads, as well as some instances of these classes
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/array
+
+== Latest version ==
+
+0.2.0.0
+
+== Version shipped with GHC 6.10.2 ==
+
+0.2.0.0
+
+== Discussion ==

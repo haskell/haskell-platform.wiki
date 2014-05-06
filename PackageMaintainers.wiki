@@ -1,0 +1,60 @@
+Every package in the platform should have an active maintainer. They are listed here.
+
+== Core Packages ==
+
+Core packages provided by GHC, and are thus maintained by "GHC Central"
+
+ * array
+ * base
+ * bytestring
+ * Cabal
+ * containers
+ * deepseq
+ * directory
+ * extensible-exceptions
+ * filepath
+ * haskell2010
+ * haskell98
+ * hpc
+ * old-locale
+ * old-time
+ * pretty
+ * process
+ * template-haskell
+ * time
+ * unix
+ * Win32
+
+== Platform Packages ==
+
+Packages the platform adds:
+
+ * cgi — Anders Kaseorg <andersk@mit.edu>
+ * fgl — Ivan.Miljenovic@gmail.com, tomberek@gmail.com
+ * GLUT — Jason Dagit <dagitj@gmail.com>, Sven Panne <sven.panne@aedion.de>
+ * haskell-src — Conrad Parker <conrad@metadecks.org>
+ * html — Don Stewart
+ * HTTP — Ganesh Sittampalam <http@projects.haskell.org>
+ * HUnit — hunit@richardg.name
+ * mtl — Edward Kmett <ekmett@gmail.com>
+ * network — Johan Tibell <johan.tibell@gmail.com>
+ * OpenGL — Jason Dagit <dagitj@gmail.com>, Sven Panne <sven.panne@aedion.de>
+ * parallel — Simon Marlow <marlowsd@gmail.com>
+ * parsec — Antoine Latter <aslatter@gmail.com>
+ * !QuickCheck — !QuickCheck developers <quickcheck@projects.haskell.org>
+ * random — rrnewton@gmail.com
+ * regex-base — !TextRegexLazy@personal.mightyreason.com
+ * regex-compat — !TextRegexLazy@personal.mightyreason.com
+ * regex-posix — !TextRegexLazy@personal.mightyreason.com
+ * stm — Simon Marlow <marlowsd@gmail.com>
+ * syb — generics@haskell.org
+ * text — Bryan O'Sullivan <bos@serpentine.com>
+ * transformers — Ross Paterson <ross@soi.city.ac.uk>
+ * xhtml — Chris Dornan <chris@chrisdornan.com>
+ * zlib — Duncan Coutts <duncan@community.haskell.org>
+
+= Proposed Packages =
+
+ * async — Simon Marlow <marlowsd@gmail.com>
+ * split — byorgey@cis.upenn.edu
+ * vector — Roman Leshchinskiy <rl@cse.unsw.edu.au>

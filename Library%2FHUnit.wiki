@@ -1,0 +1,23 @@
+== Description ==
+
+HUnit is a unit testing framework for Haskell, inspired by the JUnit tool for Java.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/HUnit
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  HUnit 1.2.0.3 || 
+|| 2009.2.0.1 ||  HUnit 1.2.0.3 ||
+
+== Latest version ==
+
+1.2.0.3
+
+== Version shipped with GHC 6.10.2 ==
+
+1.2.0.3
+
+== Discussion ==

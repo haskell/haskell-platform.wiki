@@ -1,0 +1,24 @@
+= Proposals for Package Additions to the Haskell Platform =
+
+== Making new proposals ==
+
+ * The [wiki:AddingPackages policy and procedure] for adding packages.
+ * A [wiki:AddingPackages/HowTo "how to" guide] with practical advice on how to go about proposing a package.
+ * Example proposal: [wiki:Proposals/example tar]
+
+You are also encouraged to contact the [wiki:Members#SteeringCommittee steering committee] before submitting your proposal.
+
+== Active Proposals ==
+
+ * [wiki:Proposals/attoparsec The attoparsec package]
+ * [wiki:Proposals/case-insensitive The case-insensitive package]
+ * [wiki:Proposals/async The async package]
+ * [wiki:Proposals/vector The vector package]
+ * [wiki:Proposals/split The split package]
+ * [wiki:Proposals/time-extras The time-extras package]
+ * [wiki:Proposals/juicypixels The JuicyPixels package]
+
+== Accepted Proposals ==
+
+ * [wiki:Proposals/transformers The transformers and mtl-2 packages]
+ * [wiki:Proposals/text The text package]

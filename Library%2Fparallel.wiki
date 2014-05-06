@@ -1,0 +1,23 @@
+== Description ==
+
+This package provides a library for parallel programming.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/parallel
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  parallel 1.1.0.1 || 
+|| 2009.2.0.1 ||  parallel 1.1.0.1 ||
+
+== Latest version ==
+
+1.1.0.1
+
+== Version shipped with GHC 6.10.2 ==
+
+1.1.0.1
+
+== Discussion ==

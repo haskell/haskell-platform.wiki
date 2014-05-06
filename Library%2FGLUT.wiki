@@ -1,0 +1,29 @@
+== Description ==
+
+A Haskell binding for the OpenGL Utility Toolkit, a window system independent toolkit for writing OpenGL programs.
+
+== Hackage URL ==
+
+http://hackage.haskell.org/cgi-bin/hackage-scripts/package/GLUT
+
+== History ==
+
+|| HP Version ||  Shipped with ||
+|| 2009.2.0   ||  GLUT 2.1.1.2 || 
+|| 2009.2.0.1 ||  GLUT 2.1.1.2 ||
+
+== Latest version ==
+
+'''2.1.2.1'''
+
+== Version shipped with GHC 6.10.2 ==
+
+N/A
+
+== Discussion ==
+
+It is expected that an updated version will be included in the next major release 2009.4.0.x
+
+== Tickets ==
+
+#11 #38

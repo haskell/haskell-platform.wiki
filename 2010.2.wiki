@@ -1,0 +1,18 @@
+'''Unix Src Release Candidate'''
+
+[http://projects.haskell.org/pipermail/haskell-platform/2010-July/001026.html Release Candidate 1]
+
+ * Pass: Linux / x86_64 / Arch Linux.
+ * Pass: Ubuntu 10.04 / 32 bit
+ * Pass: Ubuntu 10.04 / 64-bit
+ * Pass: 32bit Mac OS X 10.5.8
+
+'''[http://projects.haskell.org/pipermail/haskell-platform/2010-July/001141.html Mac Binary] Installer'''
+
+ * Pass: [http://projects.haskell.org/pipermail/haskell-platform/2010-July/001144.html Mac OSX 10.6.4]
+
+'''Windows Installer'''
+
+[http://code.haskell.org/~refold/HaskellPlatform-2010.2.0.0-rc1-setup.exe Windows Installer RC1]
+
+ * Pass: Windows XP 32-bit (with admin privileges)
