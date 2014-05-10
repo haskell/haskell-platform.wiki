@@ -1,6 +1,6 @@
 The organisation of the platform is divided between the release team which is responsible for operational matters, and the steering committee which is responsible for policy matters.
 
-== Release Team ==
+== =Release Team ==
 
  * Duncan Coutts, Well-Typed LLP
  * Don Stewart, Galois, Inc
@@ -16,21 +16,21 @@ The initial idea was proposed in [http://haskell.org/pipermail/libraries/2009-Ju
 
 The current [http://www.haskell.org/pipermail/libraries/2009-July/012177.html agreed] committee members are:
 
- * Adam Wick
- * Duncan Coutts
- * Iavor Diatchki
- * Isaac Dupree
- * Johan Tibell
- * Thomas Schilling
+* Adam Wick
+* Duncan Coutts
+* Iavor Diatchki
+* Isaac Dupree
+* Johan Tibell
+* Thomas Schilling
 
 You can contact the entire committee by emailing: haskell-platform-committee [AT] community.haskell.org
 
 == Specific Build Maintainers / Packagers / Releasers ==
 
- * Source: Mark Lentczner (markl [AT] glyphic.com, irc: mzero)
- * OSX: Mark Lentczner
- * Windows: Mikhail Glushenkov
- * FreeBSD: Gabor Pali (pgj [AT] freebsd.org)
- * Debian: Debian Haskell Group (debian-haskell@lists.debian.org), main contact: Joachim Breitner
- * Fedora: Jens Petersen (petersen [AT] fedoraproject.org), Fedora Haskell SIG
- * NixOS: Andres Löh (ksnix [AT] andres-loeh.de)
+* Source: Mark Lentczner (markl [AT] glyphic.com, irc: mzero)
+* OSX: Mark Lentczner
+* Windows: Mikhail Glushenkov
+* FreeBSD: Gabor Pali (pgj [AT] freebsd.org)
+* Debian: Debian Haskell Group (debian-haskell@lists.debian.org), main contact: Joachim Breitner
+* Fedora: Jens Petersen (petersen [AT] fedoraproject.org), Fedora Haskell SIG
+* NixOS: Andres Löh (ksnix [AT] andres-loeh.de)

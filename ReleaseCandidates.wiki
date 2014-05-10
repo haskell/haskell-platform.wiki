@@ -2,9 +2,9 @@ Release candidates of the upcoming release: '''2013.2.0.0'''
 
 ''Updated May 13th''
 
- * Source tarball: [http://ozonehouse.com/mark/platform/haskell-platform-2013.2.0.0-rc1.tar.gz haskell-platform-2013.2.0.0-rc1.tar.gz]
- * Mac 32-bit installer: [http://ozonehouse.com/mark/platform/Haskell%20Platform%202013.2.0.0%2032bit%20rc2.signed.pkg Haskell Platform 2013.2.0.0 32bit rc2 signed.pkg]
- * Mac 64-bit installer: [http://ozonehouse.com/mark/platform/Haskell%20Platform%202013.2.0.0%2064bit%20rc2.signed.pkg Haskell Platform 2013.2.0.0 64bit rc2 signed.pkg]
+* Source tarball: [http://ozonehouse.com/mark/platform/haskell-platform-2013.2.0.0-rc1.tar.gz haskell-platform-2013.2.0.0-rc1.tar.gz]
+* Mac 32-bit installer: [http://ozonehouse.com/mark/platform/Haskell%20Platform%202013.2.0.0%2032bit%20rc2.signed.pkg Haskell Platform 2013.2.0.0 32bit rc2 signed.pkg]
+* Mac 64-bit installer: [http://ozonehouse.com/mark/platform/Haskell%20Platform%202013.2.0.0%2064bit%20rc2.signed.pkg Haskell Platform 2013.2.0.0 64bit rc2 signed.pkg]
 
 Tickets closed for this release: [http://trac.haskell.org/haskell-platform/query?status=closed&group=component&milestone=2013.2.0.0 trac]
 

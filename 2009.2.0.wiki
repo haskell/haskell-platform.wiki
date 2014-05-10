@@ -3,12 +3,12 @@
 The following compilers, libraries and tools were specified as the 2009.2.0 Haskell Platform.
 
 == Compilers ==
-
+{|
 || Name                      || Maintainer || Version ||
 || [wiki:Compiler/GHC GHC]   || GHC Team   || 6.10.2  || 
-
+|}
 == Libraries ==
-
+{|
 || Name                                 || Maintainer   ||
 || [wiki:Library/array array]           || libraries@   || 
 || [wiki:Library/cgi cgi]               || libraries@   ||
@@ -51,12 +51,13 @@ The following compilers, libraries and tools were specified as the 2009.2.0 Hask
 || [wiki:Library/xhtml xhtml] || libraries@ ||
 || [wiki:Library/unix unix] or [wiki:Library/Win32  Win32] || libraries@ ||
 ||  [wiki:Library/zlib zlib] || dcoutts || 
-
+|}
 
 == Applications ==
-
+{|
 || Tool                                       || Maintainer ||
 || [wiki:Library/haddock haddock]             || waern    ||
 || [wiki:Library/happy happy]                 || simonmar ||
 || [wiki:Library/alex alex]                   || simonmar ||
 || [wiki:Library/cabal-install cabal-install] || dcoutts  ||
+|}
