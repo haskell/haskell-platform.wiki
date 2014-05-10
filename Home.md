@@ -6,13 +6,13 @@ Make a bug report against the Haskell Platform:
 
 == Current status ==
 
- * Stable: [http://hackage.haskell.org/platform/ Haskell Platform]
+ * Stable: [http://hackage.haskell.org/platform/](Haskell Platform)
  * ReleaseCandidates
- * [http://trac.haskell.org/haskell-platform/query?status=new&status=assigned&status=reopened&group=milestone&component=Package%20Addition&order=priority Current Package Proposals]
+ * [http://trac.haskell.org/haskell-platform/query?status=new&status=assigned&status=reopened&group=milestone&component=Package%20Addition&order=priority](Current Package Proposals)
  * PackageStaging
- * [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform Mailing list]
+ * [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform](Mailing list)
  * Discussion in #ghc @ freenode
- * [wiki:Members The Haskell Platform Infrastructure Team]
+ * [wiki:Members](The Haskell Platform Infrastructure Team)
 
 == Documentation for Package Maintainers ==
 
