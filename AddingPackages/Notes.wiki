@@ -6,7 +6,7 @@ This is an old set of notes on adding package. See the current (draft) <a href="
 }}}
 
 
-== Check list for inclusion (August 2009) ==
+=== Check list for inclusion (August 2009) ===
 
 When proposing a package for inclusion, please answer as many of these questions as you can.
 
@@ -53,16 +53,16 @@ When proposing a package for inclusion, please answer as many of these questions
 
 Discussion:
 
-== Criteria for Inclusion (Sketch) == 
+=== Criteria for Inclusion (Sketch) ===
 
 We have two competing concerns at play:
 
- * Satisfying developer need for a rich set of libraries
- * Maintaining quality and stability
+* Satisfying developer need for a rich set of libraries
+* Maintaining quality and stability
 
 This implies the platform growth must be proportionate to how well we manage to keep a lid on quality and stability.
 
-== Talkers ==
+=== Talkers ===
 
 Back in March 2009, Duncan proposed a platform comittee to decide on inclusion/exclusion: http://www.haskell.org/pipermail/libraries/2009-March/011474.html 
 
@@ -70,52 +70,52 @@ We want to organise things with two overlapping groups. A "doers" group and a "t
 with actually building installers and packages and making releases. The "talkers" group is for making decisions (in consultation with the
 community in general) about which packages go into the platform and what standards to demand of them.
 
- * When reviewing a decision to add or review, will someone on the committee champion the proposal?
+* When reviewing a decision to add or review, will someone on the committee champion the proposal?
 
-== Process ==
+=== Process ===
 
 An external party proposes a new package be included in the next major release.
 The Platform Steering Group then adjudicates, based on a set of heuristics.
 
 See also:
 
- * [http://www.python.org/dev/peps/pep-0002/ Python PEP 2 -- Procedure for Adding New Modules]
- * [http://live.gnome.org/ReleasePlanning/ModuleProposing proposing new packages for GNOME] 
+* [http://www.python.org/dev/peps/pep-0002/ Python PEP 2 -- Procedure for Adding New Modules]
+* [http://live.gnome.org/ReleasePlanning/ModuleProposing proposing new packages for GNOME] 
 
 Can we use a modified [http://scg.unibe.ch/download/champion/ Identify the Champion] decision model?
 
-== Things to look for when justifying inclusion or deprecation ==
+=== Things to look for when justifying inclusion or deprecation ===
 
 The following criteria could be turned into a "points system" or page-rank style, to clean  up noise, and help guide empirical decision making.
 
 Someone proposes a package should consider:
  
- * How popular is the package in Hackage downloads?
- * How many packages depend on it?
- * Do any applications of note depend on it?
- * Does it meet a stated end-user need?
- * Do similar systems include such a library (e.g. Python)?
- * Is it portable?
- * Does it add additional C libraries? 
- * Does it follow the package versioning system?
- * Is the code of good quality?
- * Does it have history? 
- * Is it on hackage?
- * Does it provide haddocks?
- * Does it have a test suite?
- * Does it have a maintainer?
- * Does it require new Haskell dependencies? (invariant: the platform must be closed wrt. deps)
- * Does it have a simple/configure-based Cabal build?
- * Does it conflict/compete with existing functionality?
- * Does it reuse existing types?
- * Does it follow the hierarchical naming conventions? 
- * Is it -Wall clean?
- * Have declared correctness or performance statements?
- * Is it BSD licensed?
- * Will the maintainer continue to maintain it, as demand grows ?
- * Is it thread-safe?
+* How popular is the package in Hackage downloads?
+* How many packages depend on it?
+* Do any applications of note depend on it?
+* Does it meet a stated end-user need?
+* Do similar systems include such a library (e.g. Python)?
+* Is it portable?
+* Does it add additional C libraries? 
+* Does it follow the package versioning system?
+* Is the code of good quality?
+* Does it have history? 
+* Is it on hackage?
+* Does it provide haddocks?
+* Does it have a test suite?
+* Does it have a maintainer?
+* Does it require new Haskell dependencies? (invariant: the platform must be closed wrt. deps)
+* Does it have a simple/configure-based Cabal build?
+* Does it conflict/compete with existing functionality?
+* Does it reuse existing types?
+* Does it follow the hierarchical naming conventions? 
+* Is it -Wall clean?
+* Have declared correctness or performance statements?
+* Is it BSD licensed?
+* Will the maintainer continue to maintain it, as demand grows ?
+* Is it thread-safe?
 
-== Other Points ==
+=== Other Points ===
 
 Providing a "blessed" set of libraries that is large enough to be useful for many common
 programming tasks. In fact, I'd even suggest that the goal not just be to round
@@ -131,10 +131,10 @@ Ideas and thoughts on the quality assurance process.
 
 Inclusion or exclusion in the platform will be driven by metrics, objective measurements we can extract from code. Determining appropriate metrics is a milestone.
 
- * cabal-installable libraries with haddocks.
- * packages should follow the [[Package versioning policy]]
- * The set of HP packages + core libs must be closed. In other words, all haskell dependencies must be from within the HP packages or core libs. Dependencies on C libs can be external.
- * All packages in a particular HP version must have a consistent install plan.
+* cabal-installable libraries with haddocks.
+* packages should follow the [[Package versioning policy]]
+* The set of HP packages + core libs must be closed. In other words, all haskell dependencies must be from within the HP packages or core libs. Dependencies on C libs can be external.
+* All packages in a particular HP version must have a consistent install plan.
 
 That means only one version of each package and all dependencies on packages must be satisfied by the version in the HP package set.
 
@@ -142,31 +142,31 @@ There is code in cabal-install to check the last two requirements.
 
 Other possible ideas for quality standards we might want to require:
 
- * Uses base library types, to force API standardisation
- * exposed module names must follow the hierarchical module name convention, meaning they must be in an appropriate place in the module namespace. In particular, no clash of module names should occur within the HP.
+* Uses base library types, to force API standardisation
+* exposed module names must follow the hierarchical module name convention, meaning they must be in an appropriate place in the module namespace. In particular, no clash of module names should occur within the HP.
 
-=== Other heuristics ===
+==== Other heuristics ====
 
 Packages set for inclusion should:
 
- * Have a maintainer
- * Have a bug tracker 
- * Use the correct versioning
- * Build with cabal
- * Work on all arches.
+* Have a maintainer
+* Have a bug tracker 
+* Use the correct versioning
+* Build with cabal
+* Work on all arches.
 
 Further goals:
 
- * -Wall clean
- * hlint clean (?)
- * 100% coverage.
- * Have real world use.
- * Answer a notable set of build dependencies.
- * Have a declared correctness test suite.
- * Have a declared performance test suite.
- * BSD licensed
+* -Wall clean
+* hlint clean (?)
+* 100% coverage.
+* Have real world use.
+* Answer a notable set of build dependencies.
+* Have a declared correctness test suite.
+* Have a declared performance test suite.
+* BSD licensed
 
-= Don's old proposal template =
+== Don's old proposal template ==
 
 {{{
 #!html
@@ -176,10 +176,10 @@ This is just kept in case Don didn't have a record of it</a>
 }}}
 
 
- * Package name:
- * Package url:
- * Package category:
- * Package cabal file :
+* Package name:
+* Package url:
+* Package category:
+* Package cabal file :
 
 ||'''Heuristic'''||'''Status'''||'''Notes'''||
 ||What functionality does the package provide?||||||

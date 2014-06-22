@@ -1,6 +1,5 @@
-[[PageOutline]]
 
-= How to propose a new package =
+== How to propose a new package ==
 
 So you want to propose a package to be included in the Haskell Platform.
 
@@ -8,13 +7,13 @@ You should first read the [wiki:AddingPackages policy on adding packages]. This 
 
 You're expected to become an advocate for the package. You'll have to spend a little time writing the proposal (though hopefully not too long) and time responding to questions on the mailing list.
 
-== Who writes the proposal ==
+=== Who writes the proposal ===
 
 In the simplest case there is just one package maintainer and they also write the proposal, but it doesn't have to be that way. You can have a whole team of people, for example you might have a team of maintainers and enthusiastic users who write the proposal together and advocate the package when it gets discussed on the mailing list.
 
 The only strict requirement is that the proposal must have the support of the maintainers of the package. We'd all look pretty silly if we accepted a package but then there was nobody prepared to maintain it!
 
-== What goes in the proposal itself ==
+=== What goes in the proposal itself ===
 
 You're free to use whatever structure suits the package you're proposing. Keep in mind the [wiki:AddingPackages#Procedure key point] about the proposal:
 
@@ -22,18 +21,18 @@ You're free to use whatever structure suits the package you're proposing. Keep i
 
 If you like, you can use this outline to get started:
 
- * Credits
- * Abstract
- * Rationale
- * Introduction to the API
- * Important design decisions
- * Open issues
+* Credits
+* Abstract
+* Rationale
+* Introduction to the API
+* Important design decisions
+* Open issues
 
 There's an [wiki:Proposals/example example proposal for the 'tar' package] to give you some ideas.
 
 ''Header matter''
 
-  [[wiki:Proposals/example#Tarpackageproposal example]]
+  [[Proposals/example#Tarpackageproposal|example]]
 
   Start by adding a title at the top of the document. 
 
@@ -93,7 +92,7 @@ on ${deadline}.
   Finally, add a section for open issues.  This section may be empty initially or contain questions you want the reviewers to consider.
 
 
-== The wiki ==
+=== The wiki ===
 
 Once you are happy with what you've written for the proposal, the next step is to get it onto the wiki. For this you will need an account. Currently the [/haskell-platform/wiki/ haskell-platform wiki] is open for anyone to [/haskell-platform/register register]. Once you have registered and [/haskell-platform/login logged in] then you can create and edit wiki pages.
 
@@ -109,7 +108,7 @@ Paste in the content of the proposal you have written. You can use [wiki:WikiFor
 
 You should also be sure to add a link to your package proposal from the [/haskell-platform/wiki/Proposals list of proposals].
 
-== The mailing list ==
+=== The mailing list ===
 
 The Haskell [http://www.haskell.org/mailman/listinfo/libraries libraries mailing list] is where package proposals are discussed. You have to be subscribed to be able to post to the mailing list, so make sure that you and anyone helping you with the proposal is [http://www.haskell.org/mailman/listinfo/libraries subscribed].
 
@@ -164,7 +163,7 @@ If your package is accepted then you need to make a couple final updates to the 
 Just as you deserve prominent credit in the proposal, for the effort of writing it and guiding it through the discussion process, the reviewers deserve credit for putting effort into reviewing the package. Giving proper credit to both the proposal authors and the reviewers is part of the incentives for these people to volunteer their time for the benefit of the community.
 
 
-== Questions and Answers ==
+=== Questions and Answers ===
 
 ''Isn't this proposal business a lot of work?''
   You can get someone to help you! It is fine to have several authors of a proposal and they do not all need to be maintainers of the package. Get some of your more enthusiastic users to help you.

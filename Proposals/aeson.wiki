@@ -1,4 +1,3 @@
-[[PageOutline]]
 
 = Proposal: Add the aeson package to the Haskell Platform =
 
@@ -17,8 +16,8 @@ Package maintainer: Bryan O'Sullivan
 
 The following individuals contributed to the review process:
 
-  * Bas van Dijk
-  * ...
+* Bas van Dijk
+* ...
 
 
 = Abstract =
@@ -45,9 +44,9 @@ Web applications have become prevalent. The primary data interchange format betw
 
 Encoding and decoding are each two-step processes.
 
- * To encode a value, it is first converted to an abstract syntax tree (AST) called [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson-Types.html#t:Value Value], using [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#t:ToJSON ToJSON]. This generic representation is then encoded as bytes.
+* To encode a value, it is first converted to an abstract syntax tree (AST) called [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson-Types.html#t:Value Value], using [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#t:ToJSON ToJSON]. This generic representation is then encoded as bytes.
 
- * When decoding a value, the process is reversed: the bytes are converted to an AST, then the [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#t:FromJSON FromJSON] class is used to convert to the desired type.
+* When decoding a value, the process is reversed: the bytes are converted to an AST, then the [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#t:FromJSON FromJSON] class is used to convert to the desired type.
 For convenience, the [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#v:encode encode] and [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#v:decode decode] functions combine both steps.
 
 Multiple combinators are provided to help with encoding and decoding to and from the AST. The following is an example of some of the combinators in action:
@@ -77,15 +76,15 @@ The library provides automatic derivation of the `toJSON` and `parseJSON` method
 
 Here I compare `aeson` with [http://hackage.haskell.org/package/json json], another popular JSON encoding/decoding library for Haskell. 
 
- * `aeson` encodes to and decodes from `ByteStrings` instead of `Strings` like `json`.
+* `aeson` encodes to and decodes from `ByteStrings` instead of `Strings` like `json`.
 
- * `aeson` represents JSON strings as `Text` instead of `Strings` like `json`.
+* `aeson` represents JSON strings as `Text` instead of `Strings` like `json`.
 
- * `aeson` decouples encoding from decoding, i.e. it has separate `ToJSON` and `FromJSON` classes. `json` has one class for both encoding and decoding.
+* `aeson` decouples encoding from decoding, i.e. it has separate `ToJSON` and `FromJSON` classes. `json` has one class for both encoding and decoding.
 
- * `aeson` uses a `HashMap` for representing JSON objects. `json` uses an association list. Whether a `HashMap` is the best choice remains to be seen. Also see [https://github.com/bos/aeson/issues/79#issuecomment-6369019 this comment from Bryan]. 
+* `aeson` uses a `HashMap` for representing JSON objects. `json` uses an association list. Whether a `HashMap` is the best choice remains to be seen. Also see [https://github.com/bos/aeson/issues/79#issuecomment-6369019 this comment from Bryan]. 
 
- * The [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#v:parseJSON parseJSON] method in `aeson` returns an abstract parser: 
+* The [http://hackage.haskell.org/packages/archive/aeson/0.6.2.0/doc/html/Data-Aeson.html#v:parseJSON parseJSON] method in `aeson` returns an abstract parser: 
 
 {{{
 parseJSON :: Value -> Parser a
@@ -103,4 +102,4 @@ The abstract `Parser` monad of `aeson` allows changing the implementation withou
 
 = Open issues =
 
- * `aeson-0.6.2` currently depends on `blaze-builder` which is not in the platform. Fortunately `aeson` HEAD is now using the `Builder` from `bytestring` >= 0.10 (it can still use older versions of `bytestring` by configuring `aeson` with `-fblaze-builder`).
+* `aeson-0.6.2` currently depends on `blaze-builder` which is not in the platform. Fortunately `aeson` HEAD is now using the `Builder` from `bytestring` >= 0.10 (it can still use older versions of `bytestring` by configuring `aeson` with `-fblaze-builder`).
