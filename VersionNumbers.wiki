@@ -19,20 +19,17 @@ The [[Policy|policy decision]] agreed on the libraries mailing list is that mino
 === Examples ===
 
 * 2010.1.0.0, 2010.1.1.0, ... testing pre-releases for the first major release of the year
-
 * 2010.2.0.0: first major release in 2010.
 * 2010.2.0.1: minor bug fix release, compatible with 2010.2.0.0
-
 * 2010.3.0.0, 2010.3.1.0, ... testing pre-releases for the second major release
-
 * 2010.4.0.0: second major release in 2010.
 * 2010.4.0.1: minor bug fix release, compatible with 2010.4.0.0
 
 === The general scheme for stable releases ===
 
-''' ''$year'' . ''$major-release'' . 0 .  ''$minor-version'' '''
+``` $year . $major-release . 0 .  $minor-version ```
 
-Together, the ''$year'' and ''$major-release'' identify the major version.
+Together, the `$year` and `$major-release` identify the major version.
 
 When the ''$major-release'' is even, it's a stable release. Minor (or patch-level) releases within a stable release have exactly the same API. Only bug fixes are allowed in patch-level releases.
 
