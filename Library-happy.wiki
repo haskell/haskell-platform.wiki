@@ -8,9 +8,11 @@ http://hackage.haskell.org/cgi-bin/hackage-scripts/package/happy
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  happy 1.18.2 || 
-|| 2009.2.0.1 ||  happy 1.18.4 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  happy 1.18.2 ||-
+|| 2009.2.0.1 ||  happy 1.18.4 ||-
+|}
 
 == Latest version ==
 

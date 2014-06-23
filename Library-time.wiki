@@ -8,9 +8,11 @@ http://hackage.haskell.org/cgi-bin/hackage-scripts/package/time
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  time 1.1.2.4 || 
-|| 2009.2.0.1 ||  time 1.1.2.4 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  time 1.1.2.4 ||-
+|| 2009.2.0.1 ||  time 1.1.2.4 ||-
+|}
 
 == Latest version ==
 

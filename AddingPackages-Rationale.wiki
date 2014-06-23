@@ -1,7 +1,7 @@
 
 == Rationale ==
 
-This page gives an explanation and justification for the [wiki:AddingPackages procedure for adding new packages].
+This page gives an explanation and justification for the [[AddingPackages|procedure for adding new packages]].
 
 It is not intended to be make sense as a standalone document. It should be read in the context of the policy. Each section of the policy is cross-linked to the explanation on this page and vice-versa.
 

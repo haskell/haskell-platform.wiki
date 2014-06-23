@@ -4,14 +4,11 @@ The "time" package, which is already in the Haskell Platform, is currently restr
 
 The "time-extras" package contains functionality that would be in "time" were it not for the 98 restriction. Its version number matches that of "time". Currently, it consists only of Data instances.
 
-I am the author and maintainer of "time" and "time-extras". Everyone is invited to review this proposal, following the standard procedure for proposing and reviewing packages:
- http://trac.haskell.org/haskell-platform/wiki/AddingPackages
+I am the author and maintainer of "time" and "time-extras". Everyone is invited to review this proposal, following [[AddingPackages| the standard procedure]] for proposing and reviewing packages.
 
-You can always find the latest version of this proposal here:
- http://trac.haskell.org/haskell-platform/wiki/Proposals/time-extras
+You can always find the latest version of this proposal [[Proposals-time-extras|here]].
 
-Hackage link: 
- http://hackage.haskell.org/package/time-extras
+Hackage link: [http://hackage.haskell.org/package/time-extras]
 
 -- 
 Ashley Yakeley

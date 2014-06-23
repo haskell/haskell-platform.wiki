@@ -9,9 +9,11 @@ http://hackage.haskell.org/cgi-bin/hackage-scripts/package/zlib
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  time 0.5.0.0 || 
-|| 2009.2.0.1 ||  time 0.5.0.0 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  time 0.5.0.0 ||-
+|| 2009.2.0.1 ||  time 0.5.0.0 ||-
+|}
 
 
 == Latest version ==

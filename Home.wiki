@@ -8,11 +8,11 @@ Make a bug report against the Haskell Platform:
 
 * Stable: [http://hackage.haskell.org/platform/ Haskell Platform]
 * ReleaseCandidates
-* [http://trac.haskell.org/haskell-platform/query?status=new&status=assigned&status=reopened&group=milestone&component=Package%20Addition&order=priority Current Package Proposals]
+* [https://github.com/haskell/haskell-platform/issues?labels=package-proposals Current Package Proposals]
 * PackageStaging
 * [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform Mailing list]
 * Discussion in #ghc @ freenode
-* [wiki:Members The Haskell Platform Infrastructure Team]
+* [[Members|The Haskell Platform Infrastructure Team]]
 
 == Documentation for Package Maintainers ==
 
@@ -43,12 +43,12 @@ Specific operating systems / distros
 
 == Documentation for the Release Team  ==
 
-* [wiki:Library/VersionMatrix global version matrix]
+* [[Library-VersionMatrix|global version matrix]]
 
 * VersionNumbers: how the release version numbers work
 * ReleaseProcess: prior to releases, what has to be done and when.
 * Guides for AddingPackages and QualityControl
-* [wiki:Policy Policy decisions] of the libraries mailing list.
+* [[Policy|Policy decisions]] of the libraries mailing list.
 
 ----------------
 

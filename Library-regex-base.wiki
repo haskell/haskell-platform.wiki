@@ -35,4 +35,4 @@ It would be possible to include most (or perhaps all) of the old instances, eith
 
 Duncan Coutts comments:
 
-I think this is an excellent proposal for the second major release of the platform. In that release we should update several libs to the latest versions including the regex libs and [wiki:Library/QuickCheck QuickCheck]. The first release however is sticking to the old "extra libs" that came with ghc-6.10.x.
+I think this is an excellent proposal for the second major release of the platform. In that release we should update several libs to the latest versions including the regex libs and [[Library-QuickCheck|QuickCheck]]. The first release however is sticking to the old "extra libs" that came with ghc-6.10.x.

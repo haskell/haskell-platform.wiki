@@ -51,20 +51,20 @@ One alternative that fits the requirements is a monitonically increasing major v
 
 * '''Q:''' Are pre-releases API compatible with the final release?
 
-: '''A:''' No, there is no such guarantee for testing pre-releases. Only minor stable releases are guaranteed to be API compatible with the previous minor releases in the same major release series. In practice we expect there to be an API freese some weeks before the major release, so that testers have time to check the whole thing works without there being constant API churn.
+:: '''A:''' No, there is no such guarantee for testing pre-releases. Only minor stable releases are guaranteed to be API compatible with the previous minor releases in the same major release series. In practice we expect there to be an API freese some weeks before the major release, so that testers have time to check the whole thing works without there being constant API churn.
 
-: * '''Q:''' Should the pre-release for 2010.2.0 be called 2010.1.x even if it's still 2009?
+* '''Q:''' Should the pre-release for 2010.2.0 be called 2010.1.x even if it's still 2009?
 
-'''A:''' Yes, the current date does not matter. It's the target release date that matters. It should be called 2010.1.x, not something like 2009.5.x.
+:: '''A:''' Yes, the current date does not matter. It's the target release date that matters. It should be called 2010.1.x, not something like 2009.5.x.
 
 * '''Q:''' Why not use a monitonically increasing major version number? Why use the year?
 
-: '''A:''' Because it makes it clear that it is a never a finished project, and that we do time-based rather than feature based releases. It also tells you slightly more information (e.g. you can quickly tell how out-of-date your distro's support is).
+:: '''A:''' Because it makes it clear that it is a never a finished project, and that we do time-based rather than feature based releases. It also tells you slightly more information (e.g. you can quickly tell how out-of-date your distro's support is).
 
 * '''Q:''' Why is there a redundant 0 as the third digit?
 
-: '''A:''' Because that is what is required for the platform to follow the Package Versioning Policy (PVP). Since minor releases do not  change the API at all, then the PVP dictates that we bump the 4th digit, not the 3rd. The 3rd is reserved for compatible API additions.
+:: '''A:''' Because that is what is required for the platform to follow the Package Versioning Policy (PVP). Since minor releases do not  change the API at all, then the PVP dictates that we bump the 4th digit, not the 3rd. The 3rd is reserved for compatible API additions.
 
 * '''Q:''' Why did the first 2009.2.0 release not use a 4th digit like 2009.2.0.0?
 
-: '''A:''' Because the decision to follow the PVP was made after 2009.2.0 had already been released.
+:: '''A:''' Because the decision to follow the PVP was made after 2009.2.0 had already been released.

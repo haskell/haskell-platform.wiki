@@ -8,9 +8,11 @@ http://haskell.org/ghc
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  ghc 6.10.2 || 
-|| 2009.2.0.1 ||  ghc 6.10.3 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  ghc 6.10.2 ||-
+|| 2009.2.0.1 ||  ghc 6.10.3 ||-
+|}
 
 == Latest version ==
 

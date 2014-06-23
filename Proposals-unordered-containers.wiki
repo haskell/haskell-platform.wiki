@@ -4,7 +4,7 @@
 
 This is a proposal for the unordered-containers package version 0.2.3.0 and the hashable package version 1.1.2.5 to be included in the next major release of the Haskell platform.
 
-Everyone is invited to review this proposal, following the [http://trac.haskell.org/haskell-platform/wiki/AddingPackages standard procedure for proposing and reviewing packages].
+Everyone is invited to review this proposal, following the [[AddingPackages| standard procedure for proposing and reviewing packages]].
 
 Review comments should be sent to the libraries mailing list before Monday March 25th, 2013, which is the discussion deadline.
 

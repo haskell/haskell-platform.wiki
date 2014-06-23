@@ -9,16 +9,14 @@ Maintainer: Bryan O'Sullivan (submitted with his approval)
 This is a proposal for the 'text' package to be included in the next
 major release of the Haskell platform.
 
-Everyone is invited to review this proposal, following the standard
-procedure for proposing and reviewing packages.
-
-    http://trac.haskell.org/haskell-platform/wiki/AddingPackages
+Everyone is invited to review this proposal, following [[AddingPackages|the standard
+procedure]] for proposing and reviewing packages.
 
 Review comments should be sent to the libraries mailing list by
 October 1 so that we have time to discuss and resolve issues
 before the final deadline for a call for consensus in early November.
 
-    http://trac.haskell.org/haskell-platform/wiki/ReleaseTimetable 
+[[ReleaseTimetable]]
 
 == Credits ==
 
@@ -65,7 +63,7 @@ Development repo:
     darcs get http://code.haskell.org/text/
 }}}
 
-All [http://trac.haskell.org/haskell-platform/wiki/AddingPackages#Packagerequirements package requirements] are met.
+All [[AddingPackages#Packagerequirements| package requirements]] are met.
 
 == Rationale ==
 

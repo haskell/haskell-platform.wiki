@@ -1,6 +1,6 @@
 == The Package Addition Process: a review ==
 
-This page describes our experience trying to get packages adopted via [http://trac.haskell.org.nyud.net/haskell-platform/wiki/AddingPackages the Haskell Platform addition process]. Particularly, the experience around [http://thread.gmane.org/gmane.comp.lang.haskell.libraries/13613 the 'text' package discussion].
+This page describes our experience trying to get packages adopted via [[AddingPackages|the Haskell Platform addition process]]. Particularly, the experience around [http://thread.gmane.org/gmane.comp.lang.haskell.libraries/13613 the 'text' package discussion].
 
 === Feedback ===
 

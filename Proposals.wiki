@@ -3,31 +3,31 @@
 === Making new proposals ===
 
 * The [[AddingPackages|policy and procedure]] for adding packages.
-* A [[AddingPackages/HowTo|"how to" guide]] with practical advice on how to go about proposing a package.
-* Example proposal: [[Proposals/example|tar]]
+* A [[AddingPackages-HowTo|"how to" guide]] with practical advice on how to go about proposing a package.
+* Example proposal: [[Proposals-example|tar]]
 
 You are also encouraged to contact the [[Members#SteeringCommittee|steering committee]] before submitting your proposal.
 
 === Active Proposals ===
 
-* [[Proposals/attoparsec|The attoparsec package]]
-* [[Proposals/case-insensitive|The case-insensitive package]]
-* [[Proposals/async|The async package]]
-* [[Proposals/vector|The vector package]]
-* [[Proposals/split|The split package]]
-* [[Proposals/time-extras|The time-extras package]]
-* [[Proposals/juicypixels|The JuicyPixels package]]
+* [[Proposals-attoparsec|The attoparsec package]]
+* [[Proposals-case-insensitive|The case-insensitive package]]
+* [[Proposals-async|The async package]]
+* [[Proposals-vector|The vector package]]
+* [[Proposals-split|The split package]]
+* [[Proposals-time-extras|The time-extras package]]
+* [[Proposals-juicypixels|The JuicyPixels package]]
 
 === Accepted Proposals ===
 
-* [[Proposals/transformers|The transformers and mtl-2 packages]]
-* [[Proposals/text| The text package]]
+* [[Proposals-transformers|The transformers and mtl-2 packages]]
+* [[Proposals-text| The text package]]
 
 === Other Proposals ===
 
-* [[Proposals/aeson|aeson]]
-* [[Proposals/binary|binary]]
-* [[Proposals/OpenGL|OpenGL]]
-* [[Proposals/pqueue|pqueue]]
-* [[Proposals/unordered-containers|unordered-containers]]
+* [[Proposals-aeson|aeson]]
+* [[Proposals-binary|binary]]
+* [[Proposals-OpenGL|OpenGL]]
+* [[Proposals-pqueue|pqueue]]
+* [[Proposals-unordered-containers|unordered-containers]]
 

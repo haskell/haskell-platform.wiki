@@ -23,7 +23,7 @@ Looking to the next release, 2013.2.0.0, here is a stab at the top priorities of
 
  * json — aeson
  * csv — cassava
- * byte stream parsing & generation — attoparsec & binary & ~~blaze-builder~~ (blaze-builder has been merged into bytestring)
+ * byte stream parsing & generation — attoparsec & binary & <strike>blaze-builder</strike> (blaze-builder has been merged into bytestring)
  
  * benchmarking — criterion
  * test framework — test-framework, test-framework-quickcheck2, test-framework-hunit

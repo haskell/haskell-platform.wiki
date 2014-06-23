@@ -8,9 +8,11 @@ http://hackage.haskell.org/cgi-bin/hackage-scripts/package/alex
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  alex 2.3.1 || 
-|| 2009.2.0.1 ||  alex 2.3.1 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  alex 2.3.1 ||-
+|| 2009.2.0.1 ||  alex 2.3.1 ||-
+|}
 
 == Latest version ==
 

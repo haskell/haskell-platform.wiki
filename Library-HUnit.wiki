@@ -8,9 +8,11 @@ http://hackage.haskell.org/cgi-bin/hackage-scripts/package/HUnit
 
 == History ==
 
-|| HP Version ||  Shipped with ||
-|| 2009.2.0   ||  HUnit 1.2.0.3 || 
-|| 2009.2.0.1 ||  HUnit 1.2.0.3 ||
+{|
+|| HP Version ||  Shipped with ||-
+|| 2009.2.0   ||  HUnit 1.2.0.3 ||-
+|| 2009.2.0.1 ||  HUnit 1.2.0.3 ||-
+|}
 
 == Latest version ==
 

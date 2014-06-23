@@ -1,7 +1,6 @@
 = pqueue package proposal =
-Everyone is invited to review this proposal, following the standard
-procedure for proposing and reviewing packages:
-  http://trac.haskell.org/haskell-platform/wiki/AddingPackages
+Everyone is invited to review this proposal, following [[AddingPackages|the standard
+procedure]] for proposing and reviewing packages:
 
 If you could reply with your review comments by ?? then we should have time to resolve issues before the final deadline
 on ??.

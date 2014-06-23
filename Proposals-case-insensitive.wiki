@@ -4,7 +4,7 @@
 
 This is a proposal for the 'case-insensitive' package to be included in the next major release of the Haskell platform.
 
-Everyone is invited to review this proposal, following the [http://trac.haskell.org/haskell-platform/wiki/AddingPackages standard procedure for proposing and reviewing packages].
+Everyone is invited to review this proposal, following the [[AddingPackages| standard procedure for proposing and reviewing packages]].
 
 Review comments should be sent to the libraries mailing list before Feb 10, which is the discussion deadline.
 

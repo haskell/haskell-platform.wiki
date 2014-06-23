@@ -15,39 +15,40 @@ When proposing a package for inclusion, please answer as many of these questions
  * Package category:
  * Package cabal file :
 
-||'''Heuristic'''||'''Status'''||'''Notes'''||
-||What functionality does the package provide?||||||
-||What language features/extensions does the package require?||||||
-||How popular is the package in [http://www.galois.com/~dons/hackage/popularity.html Hackage downloads]?||||||
-||How many packages depend on this package (what does it enable to build)?||||||
-||Do any applications of note depend on this package?||||||
-||Does it provide some foundational, general purpose functionality?||||||
-||Are there equivalent libraries in the Python (or other) [http://docs.python.org/library/ base libraries]?||||||
-||Is this package portable to all platforms?||||||
-||Does this package require additional C libraries?||||||
-||Does the package follow the [http://www.haskell.org/haskellwiki/Package_versioning_policy package versioning policy]?||||||
-||Is the code of high quality?||||||
-||What is the bug history of this code?||||||
-||Is the code [http://www.haskell.org/cabal/ cabalized] and hosted on [http://hackage.haskell.org/packages/archive/pkg-list.html Hackage]?||||||
-||Does it build with cabal-install?||||||
-||Does it provide [http://www.haskell.org/haddock/ haddock documentation]?||||||
-||Does it have a test suite? Does it have test coverage data?||||||
-||Who is the maintainer of the code?||||||
-||Does the package add new dependencies?||||||
-||Does the package build with build-style: Simple?||||||
-||Does this package duplicate existing functionality in the Haskell Platform?||||||
-||Does the package reuse types and data from the Haskell Platform? What types does it define?||||||
-||Does the package use the hierarchical naming conventions?||||||
-||Does the package build with -Wall?||||||
-||Does the package have performance figures/complexity annotations?||||||
-||What license does the library have?||||||
-||Is the library "Haskell-ish"?||||||
-||Is the library thread safe?||||||
-||Is the package a stop-gap for a more general solution?||||||
-||What other packages provide similar functionality?||||||
-||Will the maintainer adhear to the release schedule for the platform?||||||
-||Other relevant criteria?||||||
-
+{|
+||'''Heuristic'''||'''Status'''||'''Notes'''||-
+||What functionality does the package provide?||||||-
+||What language features/extensions does the package require?||||||-
+||How popular is the package in [http://www.galois.com/~dons/hackage/popularity.html Hackage downloads]?||||||-
+||How many packages depend on this package (what does it enable to build)?||||||-
+||Do any applications of note depend on this package?||||||-
+||Does it provide some foundational, general purpose functionality?||||||-
+||Are there equivalent libraries in the Python (or other) [http://docs.python.org/Library- base libraries]?||||||-
+||Is this package portable to all platforms?||||||-
+||Does this package require additional C libraries?||||||-
+||Does the package follow the [http://www.haskell.org/haskellwiki/Package_versioning_policy package versioning policy]?||||||-
+||Is the code of high quality?||||||-
+||What is the bug history of this code?||||||-
+||Is the code [http://www.haskell.org/cabal/ cabalized] and hosted on [http://hackage.haskell.org/packages/archive/pkg-list.html Hackage]?||||||-
+||Does it build with cabal-install?||||||-
+||Does it provide [http://www.haskell.org/haddock/ haddock documentation]?||||||-
+||Does it have a test suite? Does it have test coverage data?||||||-
+||Who is the maintainer of the code?||||||-
+||Does the package add new dependencies?||||||-
+||Does the package build with build-style: Simple?||||||-
+||Does this package duplicate existing functionality in the Haskell Platform?||||||-
+||Does the package reuse types and data from the Haskell Platform? What types does it define?||||||-
+||Does the package use the hierarchical naming conventions?||||||-
+||Does the package build with -Wall?||||||-
+||Does the package have performance figures/complexity annotations?||||||-
+||What license does the library have?||||||-
+||Is the library "Haskell-ish"?||||||-
+||Is the library thread safe?||||||-
+||Is the package a stop-gap for a more general solution?||||||-
+||What other packages provide similar functionality?||||||-
+||Will the maintainer adhear to the release schedule for the platform?||||||-
+||Other relevant criteria?||||||-
+|}
 
 ------------------------
 
@@ -181,35 +182,37 @@ This is just kept in case Don didn't have a record of it</a>
 * Package category:
 * Package cabal file :
 
-||'''Heuristic'''||'''Status'''||'''Notes'''||
-||What functionality does the package provide?||||||
-||What language features/extensions does the package require?||||||
-||How popular is the package in [http://www.galois.com/~dons/hackage/popularity.html Hackage downloads]?||||||
-||How many packages depend on this package (what does it enable to build)?||||||
-||Do any applications of note depend on this package?||||||
-||Does it provide some foundational, general purpose functionality?||||||
-||Are there equivalent libraries in the Python (or other) [http://docs.python.org/library/ base libraries]?||||||
-||Is this package portable to all platforms?||||||
-||Does this package require additional C libraries?||||||
-||Does the package follow the [http://www.haskell.org/haskellwiki/Package_versioning_policy package versioning policy]?||||||
-||Is the code of high quality?||||||
-||What is the bug history of this code?||||||
-||Is the code [http://www.haskell.org/cabal/ cabalized] and hosted on [http://hackage.haskell.org/packages/archive/pkg-list.html Hackage]?||||||
-||Does it build with cabal-install?||||||
-||Does it provide [http://www.haskell.org/haddock/ haddock documentation]?||||||
-||Does it have a test suite? Does it have test coverage data?||||||
-||Who is the maintainer of the code?||||||
-||Does the package add new dependencies?||||||
-||Does the package build with build-style: Simple?||||||
-||Does this package duplicate existing functionality in the Haskell Platform?||||||
-||Does the package reuse types and data from the Haskell Platform? What types does it define?||||||
-||Does the package use the hierarchical naming conventions?||||||
-||Does the package build with -Wall?||||||
-||Does the package have performance figures/complexity annotations?||||||
-||What license does the library have?||||||
-||Is the library "Haskell-ish"?||||||
-||Is the library thread safe?||||||
-||Is the package a stop-gap for a more general solution?||||||
-||What other packages provide similar functionality?||||||
-||Will the maintainer adhear to the release schedule for the platform?||||||
-||Other relevant criteria?||||||
+{|
+||'''Heuristic'''||'''Status'''||'''Notes'''||-
+||What functionality does the package provide?||||||-
+||What language features/extensions does the package require?||||||-
+||How popular is the package in [http://www.galois.com/~dons/hackage/popularity.html Hackage downloads]?||||||-
+||How many packages depend on this package (what does it enable to build)?||||||-
+||Do any applications of note depend on this package?||||||-
+||Does it provide some foundational, general purpose functionality?||||||-
+||Are there equivalent libraries in the Python (or other) [http://docs.python.org/Library- base libraries]?||||||-
+||Is this package portable to all platforms?||||||-
+||Does this package require additional C libraries?||||||-
+||Does the package follow the [http://www.haskell.org/haskellwiki/Package_versioning_policy package versioning policy]?||||||-
+||Is the code of high quality?||||||-
+||What is the bug history of this code?||||||-
+||Is the code [http://www.haskell.org/cabal/ cabalized] and hosted on [http://hackage.haskell.org/packages/archive/pkg-list.html Hackage]?||||||-
+||Does it build with cabal-install?||||||-
+||Does it provide [http://www.haskell.org/haddock/ haddock documentation]?||||||-
+||Does it have a test suite? Does it have test coverage data?||||||-
+||Who is the maintainer of the code?||||||-
+||Does the package add new dependencies?||||||-
+||Does the package build with build-style: Simple?||||||-
+||Does this package duplicate existing functionality in the Haskell Platform?||||||-
+||Does the package reuse types and data from the Haskell Platform? What types does it define?||||||-
+||Does the package use the hierarchical naming conventions?||||||-
+||Does the package build with -Wall?||||||-
+||Does the package have performance figures/complexity annotations?||||||-
+||What license does the library have?||||||-
+||Is the library "Haskell-ish"?||||||-
+||Is the library thread safe?||||||-
+||Is the package a stop-gap for a more general solution?||||||-
+||What other packages provide similar functionality?||||||-
+||Will the maintainer adhear to the release schedule for the platform?||||||-
+||Other relevant criteria?||||||-
+|}
