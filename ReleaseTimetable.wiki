@@ -2,27 +2,20 @@
 
 The Haskell Platform follows a time-based release process. A new major release with library extensions and new tools appears every 6 months, on the following schedule. Minor releases, with bug fixes, occur between these major dates. Learn about [[VersionNumbers#Thegeneralschemeforstablereleases| how the version numbers work]].
 
-=== 2013.2.0.0 ===
+=== 2014.2.0.0 ===
 
-* Target: May 6th, 2013
-* Announce start of process, call for proposals for additions and changes: March 4th, 2012
-* Call for proposals ends (no more proposals considered): March 25th, 2013
-* Proposals decided, Initial version list: April  8th, 2013
-* First candidates: April 22th, 2013
-* Open issues resolved, Second candidates: April 29th, 2013
-* Final release candidates: May 6th, 2013
+* Target: August 10th, 2013
 
-=== 2013.4.0.0 ===
+=== 2014.4.0.0 ===
 
-* Target: November 4th, 2013
-* Announce start of process, call for proposals for additions and changes: August 26th, 2012
-* Call for proposals ends (no more proposals considered): September 23rd, 2013
-* Proposals decided, Initial version list: October 7th, 2013
-* First candidates: October 21st, 2013
-* Open issues resolved, Second candidates: October 28th, 2013
-* Final release candidates: November 4th, 2013
+''Not yet planned.''
+
 
 == Prior Releases ==
+
+=== 2013.2.0.0 ===
+
+* Released: May 28th, 2013
 
 === 2012.4.0.0 ===
 
