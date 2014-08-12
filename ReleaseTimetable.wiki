@@ -4,7 +4,7 @@ The Haskell Platform follows a time-based release process. A new major release w
 
 === 2014.2.0.0 ===
 
-* Target: August 10th, 2013
+* Target: August 10th, 2014
 
 === 2014.4.0.0 ===
 
