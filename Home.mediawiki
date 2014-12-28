@@ -52,7 +52,7 @@ Specific operating systems / distros
 
 == Related Projects ==
 
-* [http://docs.python.org/lib/lib.html Python libraries]
+* [https://docs.python.org/2/library/ Python libraries]
 * [http://live.gnome.org/ReleasePlanning Gnome's release process]
 * [http://live.gnome.org/ReleasePlanning/ModuleProposing How to propose modules for GNOME]
 * [http://forge.ocamlcore.org/projects/batteries/ OCaml Batteries]
