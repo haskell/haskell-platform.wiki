@@ -4,7 +4,7 @@ Please report any Haskell Platform bugs through [https://github.com/haskell/hask
 
 == Current status ==
 
-* Stable: [http://hackage.haskell.org/platform/ Haskell Platform]
+* Stable: [https://www.haskell.org/platform/ Haskell Platform]
 * ReleaseCandidates
 * [https://github.com/haskell/haskell-platform/issues?labels=package-proposals Current Package Proposals]
 * PackageStaging
