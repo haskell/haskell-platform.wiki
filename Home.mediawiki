@@ -60,11 +60,11 @@ Specific operating systems / distros
 
 == Background Reading ==
 
-* [http://www.cse.unsw.edu.au/~dons/papers/CPJS08.html Haskell: Batteries Included], position paper by Don, Duncan and Isaac.
+* [https://web.archive.org/web/20110606234916/http://www.cse.unsw.edu.au/~dons/papers/CPJS08.html Haskell: Batteries Included], position paper by Don, Duncan and Isaac.
 * [http://blog.well-typed.com/2008/11/haskell-platform-talk-at-the-london-haskell-users-group/ Slides from the Haskell Platform talk]
 * [http://blog.well-typed.com/category/haskell-platform/ Haskell Platform discussion]
 * [http://donsbot.wordpress.com/2009/08/01/heuristics-for-blessing-software-packages/ More discussion]
 * Bryan O'Sullivan's [http://www.serpentine.com/blog/2008/09/26/some-notes-on-the-future-of-haskell-and-fp/ writeup] of the future of Haskell discussion
 * [http://thread.gmane.org/gmane.comp.lang.haskell.cvs.ghc/28062/focus=28807 A discussion] took place in June and July 2008 about the direction of the HLP.
-* [http://haskell.org/~duncan/ghc/%23ghc-2008-07-16.log More occurred during the #ghc meeting]
-* [http://www.consensus.net/flowchart.html Achieving formal consensus]
+* [https://ghc.haskell.org/trac/ghc/attachment/wiki/IRC_Meetings/ghc-2008-07-16.log More occurred during the #ghc meeting]
+* [https://web.archive.org/web/20131221142615/http://www.consensus.net/flowchart.html Achieving formal consensus]
