@@ -5,7 +5,7 @@ The Haskell Platform follows a time-based release process. A new major release w
 
 == Upcoming Release ==
 
-=== 2014.4.0.0 ===
+=== 2015.4.0.0 ===
 
 ''Not yet planned.''
 
