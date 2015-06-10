@@ -9,7 +9,7 @@ This page is a place for notes on how to deploy/modify the Haskell Platform sect
   - `downloads.haskell.org`
     - operated by the fastly CDN
     - only accessible by IP address, currently 23.253.148.101
-    - the urls http://www.haskell.org/platform/download/* are rewritten to http://downloads.haskell.org/~platform/*
+    - the urls http://www.haskell.org/platform/download/* are rewritten to http://downloads.haskell.org/~platform/* which are then served by the fastly servers
     - when creating links, use the haskell.org urls as the canonical urls
 
 - For access, contact:
