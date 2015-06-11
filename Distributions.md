@@ -77,7 +77,7 @@ RPM packages are largely compatible between distributions.
 # BSDs
 ## OpenBSD
 
-* Uses Portsorg/search?keywords=haskell-platform
+* Uses Ports
 * Latest Platform: 2014.2.0.0
 * Package: <http://openports.se/meta/haskell-platform>
 * Contact: Matthias Kilian <http://openports.se/bbmaint.php?maint=kili|a|openbsd.org>
