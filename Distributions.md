@@ -71,7 +71,7 @@ RPM packages are largely compatible between distributions.
 ## NixOS
 
 * Sadly Platform packaging effort seems to have stalled
-* Latest Platform: 
+* Latest Platform: 2012.4.0.0?
 * Package: <http://hydra.nixos.org/job/nixpkgs/trunk/haskellPlatform>
 
 # BSDs
