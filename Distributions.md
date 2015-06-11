@@ -70,9 +70,8 @@ RPM packages are largely compatible between distributions.
 
 ## NixOS
 
-* Sadly Platform packaging effort seems to have stalled
-* Latest Platform: 2012.4.0.0?
-* Package: <http://hydra.nixos.org/job/nixpkgs/trunk/haskellPlatform>
+* Platform was dropped at the beginning of 2015 as 2014.2.0.0 was too old to efficiently support
+* Latest Platform: none
 
 # BSDs
 ## OpenBSD
