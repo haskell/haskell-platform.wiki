@@ -85,4 +85,4 @@ RPM packages are largely compatible between distributions. [http://justhub.org/]
 ## MacPorts
 
 * Similar to BSD Ports
-* Package: https://trac.macports.org/browser/trunk/dports/devel/haskell-platform/Portfile
+* Package: <https://trac.macports.org/browser/trunk/dports/devel/haskell-platform/Portfile>
