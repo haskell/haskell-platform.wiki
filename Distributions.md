@@ -28,7 +28,7 @@ Last checked platform version: 11 June 2015
 ## RPM-based
 `rpm` is the Redhat Package Manager and is used by several distributions.
 
-RPM packages are largely compatible between distributions. [http://justhub.org/](JustHub) seems to once have provided an alternative Haskell distribution targeting Redhat-based distributions.
+RPM packages are largely compatible between distributions.
 
 ### Redhat Enterprise Linux (RHEL)
 
