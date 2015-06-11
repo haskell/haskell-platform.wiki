@@ -11,7 +11,7 @@
 ## Fedora
 
 * Package: https://apps.fedoraproject.org/packages/haskell-platform
-* petersen@redhat.com
+* Jens Petersen
 
 ## Gentoo
 
