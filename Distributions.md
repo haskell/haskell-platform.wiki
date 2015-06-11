@@ -1,6 +1,8 @@
 # Linux
 ## dpkg-based
 
+`dpkg` is Debian's package manager.
+
 ### Debian
 
 * Package: <https://packages.debian.org/search?keywords=haskell-platform&searchon=names&suite=all&section=all>
