@@ -74,3 +74,15 @@ RPM packages are largely compatible between distributions. [http://justhub.org/]
 * Package: <http://www.freshports.org/devel/hs-haskell-platform/>
 * Contact: haskell@freebsd.org
 
+# Mac OS X
+
+## Homebrew
+
+* Ruby-based package recipes
+* Platform packaging effort [abandoned](https://github.com/Homebrew/homebrew/issues/31609#issuecomment-54891564)
+* Looks like it wouldn't be too hard to revive using [`homebrew-binary`](https://github.com/Homebrew/homebrew-binary)
+
+## MacPorts
+
+* Similar to BSD Ports
+* Package: https://trac.macports.org/browser/trunk/dports/devel/haskell-platform/Portfile
