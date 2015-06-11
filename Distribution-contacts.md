@@ -1,17 +1,36 @@
 # Linux
-## Debian
+## dpkg-based
+
+### Debian
 
 * Package: https://packages.debian.org/search?keywords=haskell-platform&searchon=names&suite=all&section=all
 * Contact: Joachim Breitner
 
-## Redhat
+### RPM-based
+`rpm` is the Redhat Package Manager and is used by several distributions.
 
-* Package: Sadly there's no publicly accessible package index that I've found
+RPM packages are largely compatible between distributions. [http://justhub.org/](JustHub) seems to be provided alternative an alternative Haskell distribution targetting RedHat-based distributions.
 
-## Fedora
+### Redhat Enterprise Linux (RHEL)
 
+* Redhat's commercial offering, packages are typically quite old
+* Package: Not sure as I've not been able to find a publicly accessible package index
+
+### CentOS
+
+* A community-supported variant of RHEL, fairly widely deployed in the server space.
+* [Apparently](http://www.redhat.com/en/about/press-releases/red-hat-and-centos-join-forces) once again under the control of RedHat as of 2014
+* Package: Again, no publicly accessible index
+
+### Fedora
+
+* Redhat's community offering
 * Package: https://apps.fedoraproject.org/packages/haskell-platform
 * Jens Petersen
+
+### Scientific Linux
+
+* A derivative of CentOS
 
 ## Gentoo
 
