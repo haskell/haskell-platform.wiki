@@ -9,7 +9,7 @@ Last checked platform version: 11 June 2015
 
 * Latest Platform: 2014.2.0.0
 * Package: <https://packages.debian.org/search?keywords=haskell-platform&searchon=names&suite=all&section=all>
-* Contact: Joachim Breitner <mail@joachim-breitner.de>
+* Contact: Debian Haskell Group <debian-haskell@lists.debian.org> (Joachim Breitner reads that)
 
 ### Ubuntu
 
