@@ -1,16 +1,11 @@
 == Release timetable ==
 
-The Haskell Platform follows a time-based release process. A new major release with library extensions and new tools appears every 6 months, on the following schedule. Minor releases, with bug fixes, occur between these major dates. Learn about [[VersionNumbers#Thegeneralschemeforstablereleases| how the version numbers work]].
+The Haskell Platform follows a release process tied to GHC releases. Minor releases, with bug fixes, occur between these major dates. Learn about [[VersionNumbers#Thegeneralschemeforstablereleases| how the version numbers work]].
+
+The canonical source for past releases is now the platform website itself and the trace of information in the Releases.hs files that generate it. The remainder of this page is preserved for archival puproses.
 
 
-== Upcoming Release ==
-
-=== 2015.4.0.0 ===
-
-''Not yet planned.''
-
-
-== Current Release ==
+== Past Releases ==
 
 === 2014.2.0.0 ===
 
