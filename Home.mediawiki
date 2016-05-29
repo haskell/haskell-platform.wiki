@@ -1,12 +1,14 @@
-The Haskell Platform Infrastructure Team helps to coordinate the platform release process, mainly by organizing a release schedule tied to ghc releases, and keeping everyone informed about the various stages of that schedule. We work for the developer community, helping everyone to work together and make progress. We try not to get in the way. The platform itself is maintained as a github repo centered around the "hptool" -- a shake-based haskell build system for preparing platform distributions: https://github.com/haskell/haskell-platform/.
+The Haskell Platform Infrastructure Team helps to coordinate the platform release process, mainly by organizing a release schedule tied to GHC releases, and keeping everyone informed about the various stages of that schedule. We work for the developer community, helping everyone to work together and make progress. We try not to get in the way. The platform itself is maintained as a github repo centered around the "hptool" -- a shake-based haskell build system for preparing platform distributions: https://github.com/haskell/haskell-platform/.
 
 Please report any Haskell Platform bugs through [https://github.com/haskell/haskell-platform/issues our Github tracker].
+
+**Note: The bulk of this wiki is now out of date and preserved for reference**. Platform releases are now tied to GHC releases, with potential minor updates in between. Information on building the platform is in the code of the haskell-platform repo (the readme in particular) and the contents of past releases are documented in the Releases.hs files as well as on the http://haskell.org/platform website. Communication on the platform can largely be managed through github tickets or directly contacting maintainers. 
 
 == Current status ==
 
 * Stable: [https://www.haskell.org/platform/ Haskell Platform]
 * [https://github.com/haskell/haskell-platform/issues?labels=package-proposals Current Package Proposals]
-* [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform Mailing list]
+* [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform Mailing list] (largely defunct)
 * Discussion in #ghc and #haskell-infrastructure @ freenode
 
 == Documentation for Package Maintainers ==
