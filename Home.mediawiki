@@ -5,12 +5,9 @@ Please report any Haskell Platform bugs through [https://github.com/haskell/hask
 == Current status ==
 
 * Stable: [https://www.haskell.org/platform/ Haskell Platform]
-* ReleaseCandidates
 * [https://github.com/haskell/haskell-platform/issues?labels=package-proposals Current Package Proposals]
-* PackageStaging
 * [http://projects.haskell.org/cgi-bin/mailman/listinfo/haskell-platform Mailing list]
-* Discussion in #ghc @ freenode
-* [[Members|The Haskell Platform Infrastructure Team]]
+* Discussion in #ghc and #haskell-infrastructure @ freenode
 
 == Documentation for Package Maintainers ==
 
