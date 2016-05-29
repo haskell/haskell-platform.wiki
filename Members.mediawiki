@@ -1,0 +1,13 @@
+== Specific Build Maintainers / Packagers / Releasers ==
+
+* Source: @gbaz
+* OSX: @gbaz
+* Windows: @randen
+* Linux generic: @dagit
+
+Note: Below info may be out of date
+
+* FreeBSD: Gabor Pali (pgj [AT] freebsd.org)
+* Debian: Debian Haskell Group (debian-haskell@lists.debian.org), main contact: Joachim Breitner
+* Fedora: Jens Petersen (petersen [AT] fedoraproject.org), Fedora Haskell SIG
+* NixOS: Andres Löh (ksnix [AT] andres-loeh.de)
