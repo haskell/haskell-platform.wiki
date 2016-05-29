@@ -19,19 +19,6 @@ This info is for people who maintain a package that is currently part of the pla
 * UpgradingPackages : when we upgrade existing packages
 * PackageMaintainers : maintainer contacts for each package in the platform
 
-
-== Documentation for Distro Maintainers ==
-
-If you make packages for a specific operating system or distribution then this is for you.
-
-* ReleaseTimetable: dates for upcoming releases
-* VersionNumbers: how the Haskell Platform release version numbers work
-
-Specific operating systems / distros
-
-* [[Windows|Windows]]
-* [[OSX|OS X]]
-
 == Documentation for the Release Team  ==
 
 * [[Library-VersionMatrix|global version matrix]]
